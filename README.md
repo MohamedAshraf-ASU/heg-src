@@ -68,7 +68,7 @@ A chain of the paper's experiments (Foodmart, default settings, seed 1):
 java HEG DatasetsHEP/foodmart.txt DatasetsHEP/foodmart_investmentValues.txt XP_Output/foodmart_s1.txt --seed 1
 ```
 
-Its 6,000 sampled patterns include 1,485 distinct patterns, and their median efficiency is 10.875; so a given seed reproduces the same chain.
+Its 6,000 sampled patterns include 1,485 distinct patterns, and their median efficiency is 10.875.
 
 ## Output
 
